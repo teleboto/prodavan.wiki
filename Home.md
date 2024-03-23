@@ -1,1 +1,1 @@
-Welcome to the prodavan wiki!
+Продаван приветствует своих создателей!
